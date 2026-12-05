@@ -1,6 +1,7 @@
 cs2_gc
 > [!CAUTION]
-> This project is incomplete and not ready for general use. You could get a VAC ban for this. Be careful.
+> This project is incomplete and not ready for general use, you could get a VAC ban for this, be careful.
+> 
 In Valve games, the Game Coordinator (GC) is a backend service most notably responsible for matchmaking and inventory management (like loadouts and skins). This project redirects the GC traffic to a custom, in-process implementation, eliminating the need for a separate GC server.
 Features
 Inventory: Editing, equipping, case opening, stickers, patches, graffiti, StatTrak, storage units, name tags, music kits and the in-game store
